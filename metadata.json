@@ -1,0 +1,6 @@
+{
+  "name": "FormFill Assistant",
+  "description": "An intelligent document assistant that helps you complete PDF forms section-by-section with clear, conversational questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
